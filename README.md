@@ -1,0 +1,2 @@
+# kdr
+solento e-ticaret 
